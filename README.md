@@ -1,11 +1,11 @@
-# 🪦 — One Emoji for the Market Today
+# One Emoji for the Market Today — Melting Face
 
-Entry 2 for the make.fun bounty "One Emoji for the Market Today".
+[![Bounty](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
+[![Rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/Nghyuu/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
+[![Reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/Nghyuu/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
 
-The pick: **🪦 HEADSTONE (U+1FAA6)** — the market's grave marker for 5 December 2026, when Bitcoin flash-crashed to $41,666, its lowest since February 2024, with $3.62B liquidated in 24 hours and the total crypto market cap falling below $1 trillion.
+One emoji for the market today: 🫠 (Melting Face, U+1FAE0).
 
-The program writes exactly that one emoji — no words, no other characters, no trailing newline — to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+The market didn't bleed or die today — it melted. Bitcoin fell about 30% in 45 hours, $3.62B of positions were liquidated, and portfolios dissolved in real time. The melting face is the face of watching everything you own turn to liquid.
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
-[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/Nghyuu/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
-[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/Nghyuu/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
+`main.ts` writes exactly that one emoji to `$MAKEFUN_OUTPUT_DIR/entry.txt`.

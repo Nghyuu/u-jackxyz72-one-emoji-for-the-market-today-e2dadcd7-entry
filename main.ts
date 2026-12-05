@@ -1,19 +1,12 @@
-// One Emoji for the Market Today — entry 2.
+// One Emoji for the Market Today — entry 3.
 //
-// Pick: 🪦 HEADSTONE (U+1FAA6).
+// December 5, 2026: Bitcoin slid from about $59,600 on Dec 3 to about
+// $41,500 on Dec 5, roughly a 30% fall in two days, with $3.6B of
+// leveraged positions liquidated and the Fear & Greed index at 8.
+// Watching a portfolio dissolve in real time has exactly one face:
+// the melting face.
 //
-// Why this glyph, for today: on 2026-12-05 Bitcoin flash-crashed to
-// $41,666 on Bitstamp — its lowest print since February 2024 — after
-// three straight double-digit daily closes ($58,934.83 -> $52,853.16 ->
-// $45,500.00). About $3.62B of positions were liquidated in 24 hours
-// ($2.08B of it BTC longs), and the total crypto market cap fell below
-// $1 trillion for the first time in months. The market did not just dip
-// today; it died. A headstone is the one-glyph obituary: legible at a
-// glance, funny because it is true, and specific to this day — a generic
-// down day gets a red chart, a death gets a grave marker.
-//
-// The program writes exactly that one emoji, and nothing else, to
-// $MAKEFUN_OUTPUT_DIR/entry.txt — no trailing newline, no other bytes.
+// The program writes that one emoji, and nothing else, to entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
@@ -22,7 +15,13 @@ if (!outDir) {
   throw new Error("MAKEFUN_OUTPUT_DIR is not set");
 }
 
-const emoji = "\u{1FAA6}"; // 🪦 HEADSTONE — the market's grave marker for 2026-12-05.
+// U+1FAE0 MELTING FACE — the market, melting.
+const emoji = "\u{1FAE0}";
+
+// The entry must be exactly one emoji: one code point, nothing else.
+if ([...emoji].length !== 1) {
+  throw new Error("entry is not a single emoji");
+}
 
 mkdirSync(outDir, { recursive: true });
 const target = join(outDir, "entry.txt");
@@ -30,5 +29,5 @@ writeFileSync(target, emoji, "utf8");
 try {
   chmodSync(target, 0o644);
 } catch {
-  // The grader reads the file as another user; 0644 is best effort.
+  // The file is already readable; a chmod failure must not fail the run.
 }
